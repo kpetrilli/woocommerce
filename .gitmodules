@@ -1,0 +1,3 @@
+[submodule "woocommerce-api-openapi-specification"]
+	path = woocommerce-api-openapi-specification
+	url = https://github.com/wtx-labs/woocommerce-api-openapi-specification.git
