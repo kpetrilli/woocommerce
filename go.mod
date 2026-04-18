@@ -1,4 +1,4 @@
-module woocommerce
+module github.com/kpetrilli/woocommerce
 
 go 1.26.2
 
